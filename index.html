@@ -1,0 +1,349 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GLOWÉ | Beauty & Cosmetics</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #fffaf8;
+    color: #352b2b;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #fff;
+}
+
+.logo {
+    font-size: 30px;
+    letter-spacing: 5px;
+    font-weight: bold;
+    color: #b77b7e;
+}
+
+nav a {
+    text-decoration: none;
+    color: #443838;
+    margin-left: 30px;
+    font-size: 14px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #c17f85;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background:
+    linear-gradient(90deg, rgba(255,246,243,.96), rgba(255,246,243,.2)),
+    url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?w=1600')
+    center/cover;
+}
+
+.hero-content {
+    max-width: 480px;
+}
+
+.hero h1 {
+    font-size: 65px;
+    line-height: 1.1;
+    color: #8e555b;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 30px;
+    color: #665454;
+}
+
+.btn {
+    display: inline-block;
+    padding: 15px 35px;
+    background: #b77b7e;
+    color: white;
+    text-decoration: none;
+    letter-spacing: 2px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.btn:hover {
+    background: #8e555b;
+    transform: translateY(-3px);
+}
+
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 36px;
+    color: #925f63;
+    margin-bottom: 15px;
+}
+
+.subtitle {
+    color: #998383;
+    margin-bottom: 45px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.product {
+    background: white;
+    padding-bottom: 25px;
+    transition: .3s;
+}
+
+.product:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 30px #e9d6d4;
+}
+
+.product img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+}
+
+.product h3 {
+    margin: 20px 0 10px;
+    color: #6c4b4b;
+}
+
+.price {
+    color: #b77b7e;
+    font-weight: bold;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    padding: 80px 10%;
+    background: #f5e8e5;
+}
+
+.about img {
+    width: 50%;
+    height: 420px;
+    object-fit: cover;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about-text h2 {
+    font-size: 38px;
+    color: #925f63;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    line-height: 1.9;
+    color: #705c5c;
+    margin-bottom: 25px;
+}
+
+.banner {
+    padding: 80px 20px;
+    text-align: center;
+    background: #c38b8d;
+    color: white;
+}
+
+.banner h2 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.banner p {
+    margin-bottom: 25px;
+}
+
+.banner .btn {
+    background: white;
+    color: #a76e72;
+}
+
+footer {
+    background: #382e30;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+footer p {
+    font-size: 13px;
+    color: #d6bebe;
+    margin-top: 12px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 8px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 480px;
+        padding: 50px 7%;
+        background-position: 60% center;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .products {
+        grid-template-columns: 1fr;
+    }
+
+    .product img {
+        height: 350px;
+    }
+
+    .about {
+        flex-direction: column;
+    }
+
+    .about img {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">GLOWÉ.</div>
+
+    <nav>
+        <a href="#home">HOME</a>
+        <a href="#products">PRODUCTS</a>
+        <a href="#about">ABOUT</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <h1>Beauty is your own glow.</h1>
+        <p>
+            Discover the art of beauty with GLOWÉ.
+            Elegant cosmetics designed to celebrate
+            your natural beauty and confidence.
+        </p>
+        <a href="#products" class="btn">DISCOVER MORE</a>
+    </div>
+</section>
+
+<section class="section" id="products">
+    <h2>Our Bestsellers</h2>
+    <p class="subtitle">
+        Your beauty essentials, carefully selected.
+    </p>
+
+    <div class="products">
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?w=700"
+            alt="Luxury lipstick">
+            <h3>Velvet Lipstick</h3>
+            <p class="price">$24.00</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=700"
+            alt="Makeup products">
+            <h3>Glow Makeup Set</h3>
+            <p class="price">$39.00</p>
+        </div>
+
+        <div class="product">
+            <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=700"
+            alt="Beauty cosmetics">
+            <h3>Luxury Beauty Kit</h3>
+            <p class="price">$45.00</p>
+        </div>
+
+    </div>
+</section>
+
+<section class="about" id="about">
+
+    <img
+    src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?w=900"
+    alt="Beauty and fashion editorial">
+
+    <div class="about-text">
+        <h2>More than just makeup.</h2>
+
+        <p>
+            At GLOWÉ, we believe every woman deserves
+            to feel beautiful, confident and unique.
+            Our brand combines elegance, creativity
+            and modern beauty trends.
+        </p>
+
+        <p>
+            Express yourself. Celebrate your individuality.
+            Let your natural glow shine.
+        </p>
+
+        <a href="#contact" class="btn">OUR STORY</a>
+    </div>
+
+</section>
+
+<section class="banner">
+    <h2>Discover Your Glow</h2>
+    <p>Beauty begins with you. Find your perfect look.</p>
+    <a href="#products" class="btn">SHOP COLLECTION</a>
+</section>
+
+<footer id="contact">
+    <h2>GLOWÉ.</h2>
+    <p>Instagram: @glowe.beauty</p>
+    <p>Email: hello@glowebeauty.com</p>
+    <p>© 2026 GLOWÉ Cosmetics. All rights reserved.</p>
+</footer>
+
+</body>
+</html>ііі
